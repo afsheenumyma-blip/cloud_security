@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+    background: linear-gradient(135deg, #f4f7fb, #eef2f7);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Card */
+.card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 35px;
+    width: 360px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Heading */
+.card h3 {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid #dfe6ee;
+}
+
+.form-control:focus {
+    border-color: #5b8def;
+    box-shadow: 0 0 0 2px rgba(91,141,239,0.1);
+}
+
+/* Button */
+.btn-primary {
+    background: #5b8def;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.btn-primary:hover {
+    background: #4a7ad9;
+}
+
+/* Link */
+a {
+    text-decoration: none;
+    color: #5b8def;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h3 class="text-center mb-4">Create Account ✨</h3>
+
+<form action="/register_user" method="POST">
+
+<input type="text" name="username" class="form-control mb-3" placeholder="Username" required>
+
+<input type="email" name="email" class="form-control mb-3" placeholder="Email address" required>
+
+<input type="password" name="password" class="form-control mb-3" placeholder="Password" required>
+
+<button class="btn btn-primary w-100">Register</button>
+
+</form>
+
+<p class="text-center mt-3">
+Already have an account? <a href="/">Login</a>
+</p>
+
+</div>
+
+</body>
+</html>
